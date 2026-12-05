@@ -1,0 +1,17 @@
+{
+  "name": "青柚校园",
+  "appid": "",
+  "versionName": "1.0.0",
+  "versionCode": 100,
+  "uni-appx": {},
+  "quickapp": {},
+  "mp-weixin": {
+    "appid": "wxfake000000000000",
+    "setting": {
+      "urlCheck": false,
+      "es6": true
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}

@@ -2,7 +2,6 @@
   port: 8080
 
 spring:
-  # 本地私有配置从 application-local.yml 读取（该文件不提交到仓库）
   profiles:
     active: local
   datasource:
